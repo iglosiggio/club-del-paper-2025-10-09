@@ -1,0 +1,6 @@
+- [Efficient implementation of the smalltalk-80 system](https://doi.org/10.1145/800017.800542)
+- [Optimizing dynamically-typed object-oriented languages with polymorphic inline caches](https://doi.org/10.1007/BFb0057013)
+- [An efficient implementation of SELF a dynamically-typed object-oriented language based on prototypes](https://doi.org/10.1145/74878.74884)
+- [Adaptive optimization for Self: Reconciling High Performance with Exploratory Programming](http://infolab.stanford.edu/pub/cstr/reports/cs/tr/94/1520/CS-TR-94-1520.pdf)
+- [Bytecodes meet combinators: invokedynamic on the JVM](https://doi.org/10.1145/1711506.1711508)
+- [Inline caching meets quickening](https://dl.acm.org/doi/10.5555/1883978.1884008)
