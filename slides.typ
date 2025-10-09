@@ -12,6 +12,19 @@
   count: "number",
 )
 
+== `whoami`
+
+- Me llamo Ignacio Esteban Losiggio, me dicen _mega_.
+- #link("https://t.me/soymega")[\@soymega] en Telegram.
+- Trabajé dos años en Onapsis haciendo análisis de código:
+  - Análisis estático de SQLScript (Lenguaje de SAP HANA).
+  - Análisis dinámico de JavaScript (En entornos SAP HANA).
+  - Análisis dinámico de APEX (Lenguaje de Salesforce).
+- El año pasado hice una pasantía con el equipo de Pharo.
+  - Lo que presento acá es mi tema de tesis :)
+    - #text(size: 9pt)[(En realidad es un review de las cosas que tuve que leer
+      para empezar mi tesis)]
+
 == Agenda
 
 - Pequeño overview de la compilación Just-In-Time
@@ -20,16 +33,6 @@
 - Spin-off 1: Compilación Adaptativa
 - Spin-off 2: Quickening
 - Spin-off 3: `invokedynamic` (Cachés definidas por el usuario)
-
-== Bibliografía
-
-- #link("https://doi.org/10.1145/800017.800542")[L. Peter Deutsch and Allan M. Schiffman. 1984. Efficient implementation of the smalltalk-80 system.]
-- #link("https://doi.org/10.1007/BFb0057013")[Hölzle, U., Chambers, C., Ungar, D. 1991. Optimizing dynamically-typed object-oriented languages with polymorphic inline caches.]
-- #link("https://doi.org/10.1145/74878.74884")[C. Chambers, D. Ungar, and E. Lee. 1989. An efficient implementation of SELF a dynamically-typed object-oriented language based on prototypes.]
-- #link("https://exhibits.stanford.edu/stanford-pubs/catalog/wd794zn0241")[Urs Holzle. 1994. Adaptive Optimization for SELF: Reconciling High Performance with Exploratory Programming.]
-- #link("https://dl.acm.org/doi/10.5555/1883978.1884008")[Stefan Brunthaler. 2010. Inline caching meets quickening.]
-- #link("https://doi.org/10.1145/1711506.1711508")[John R. Rose. 2009. Bytecodes meet combinators: `invokedynamic` on the JVM.]
-- #link("https://mathiasbynens.be/notes/shapes-ics")[Mathias Bynens, Benedikt Meurer. 2018. JavaScript engine fundamentals: Shapes and Inline Caches]
 
 = Inline Caching Monomórfico
 
@@ -449,3 +452,15 @@ adaptarse a los cambios de workload.
   - Permiten que otras partes del runtime analicen el workload actual.
 - Las ICs reducen el costo del polimorfismo no usado.
   - Pero no bajan el costo de escribir código altamente polimórfico.
+
+== Bibliografía
+
+- #link("https://doi.org/10.1145/800017.800542")[L. Peter Deutsch and Allan M. Schiffman. 1984. Efficient implementation of the smalltalk-80 system.]
+- #link("https://doi.org/10.1007/BFb0057013")[Hölzle, U., Chambers, C., Ungar, D. 1991. Optimizing dynamically-typed object-oriented languages with polymorphic inline caches.]
+- #link("https://doi.org/10.1145/74878.74884")[C. Chambers, D. Ungar, and E. Lee. 1989. An efficient implementation of SELF a dynamically-typed object-oriented language based on prototypes.]
+- #link("https://exhibits.stanford.edu/stanford-pubs/catalog/wd794zn0241")[Urs Holzle. 1994. Adaptive Optimization for SELF: Reconciling High Performance with Exploratory Programming.]
+- #link("https://dl.acm.org/doi/10.5555/1883978.1884008")[Stefan Brunthaler. 2010. Inline caching meets quickening.]
+- #link("https://doi.org/10.1145/1711506.1711508")[John R. Rose. 2009. Bytecodes meet combinators: `invokedynamic` on the JVM.]
+//- #link("https://mathiasbynens.be/notes/shapes-ics")[Mathias Bynens, Benedikt Meurer. 2018. JavaScript engine fundamentals: Shapes and Inline Caches]
+
+#align(center, text(size: 24pt)[¿Preguntas?])
